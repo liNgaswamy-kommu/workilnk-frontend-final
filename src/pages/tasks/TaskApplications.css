@@ -1,0 +1,117 @@
+/* ── Page Header ── */
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--red);
+  font: 600 13px var(--font-body);
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ── Task Info Banner ── */
+.task-info-banner {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  align-items: center;
+}
+
+.task-info-banner-title p:first-child {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 2px;
+}
+
+.task-info-banner-title p:last-child {
+  font-weight: 700;
+  font-size: 16px;
+  color: #fff;
+}
+
+.task-info-divider {
+  width: 1px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+}
+
+.task-info-item p:first-child {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.task-info-item p:last-child {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* ── Applicant Card ── */
+.applicant-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.applicant-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e63232, #a01010);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.applicant-bid {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 1px;
+}
+
+.applicant-bid strong {
+  color: #4ade80;
+  font-size: 14px;
+}
+
+.applicant-message {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 12px 0 0;
+  border-left: 3px solid var(--red);
+}
+
+.applicant-message p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* ── Action Buttons Row ── */
+.app-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.app-actions .btn-action {
+  flex: 1;
+}

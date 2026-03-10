@@ -1,0 +1,65 @@
+.post-task-page { padding-bottom: 80px; }
+.post-task-header { display:flex; justify-content:space-between; align-items:flex-start; padding:36px 0 28px; gap:16px; flex-wrap:wrap; }
+.post-task-title { font-size:26px; font-family:var(--font-display); color:var(--text-primary); }
+.post-task-sub   { font-size:14px; color:var(--text-muted); margin-top:4px; }
+.post-task-body  { background:var(--wc-bg); border-radius:var(--r-xl); padding:40px; box-shadow:var(--shadow-lg); }
+.post-task-actions { display:flex; gap:12px; margin-top:36px; }
+
+.form-section { margin-bottom:36px; padding-bottom:36px; border-bottom:1px solid var(--wc-border); }
+.form-section:last-of-type { border-bottom:none; margin-bottom:0; }
+.section-label { font-size:15px; font-weight:700; color:var(--wc-text); margin-bottom:20px; padding-bottom:10px; border-bottom:2px solid var(--red); display:inline-block; }
+.section-desc  { font-size:13px; color:var(--wc-muted); margin-bottom:16px; margin-top:-12px; }
+
+.field-error { font-size:12px; color:#dc2626; font-weight:600; margin-top:5px; display:block; }
+.input-error { border-color:#dc2626 !important; background:#fff5f5 !important; }
+.input-error:focus { box-shadow:0 0 0 3px rgba(220,38,38,0.12) !important; }
+
+/* ── DatePicker day styles ── */
+.react-datepicker__day.dp-today {
+  background-color: #e63232 !important;
+  color: #fff !important;
+  border-radius: 50% !important;
+  font-weight: 700 !important;
+}
+.react-datepicker__day.dp-today:hover {
+  background-color: #c42020 !important;
+}
+.react-datepicker__day.dp-past {
+  color: #b0b7c3 !important;
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+  text-decoration: line-through;
+}
+
+@media (max-width:768px) {
+  .post-task-body { padding:24px 20px; border-radius:var(--r-lg); }
+  .post-task-actions { flex-direction:column; }
+  .post-task-actions .btn-red, .post-task-actions .btn-ghost { width:100%; }
+}
+/* ── Instant Task toggle ── */
+.instant-task-toggle {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 20px; border-radius: 14px;
+  border: 1.5px solid var(--border); cursor: pointer;
+  transition: all .2s; background: var(--bg-card);
+}
+.instant-task-toggle:hover { border-color: #fbbf24; background: rgba(245,158,11,.05); }
+.instant-task-toggle.active { border-color: #fbbf24; background: rgba(245,158,11,.08); }
+
+.instant-task-icon { font-size: 32px; flex-shrink: 0; }
+.instant-task-info { flex: 1; }
+.instant-task-info strong { font-size: 15px; color: var(--text); display: block; margin-bottom: 4px; }
+.instant-task-info p { font-size: 13px; color: var(--text-muted); margin: 0; line-height: 1.5; }
+
+/* Toggle switch */
+.toggle-switch {
+  width: 44px; height: 24px; border-radius: 12px;
+  background: var(--border); transition: background .2s; position: relative; flex-shrink: 0;
+}
+.toggle-switch.on { background: #fbbf24; }
+.toggle-knob {
+  position: absolute; top: 3px; left: 3px;
+  width: 18px; height: 18px; border-radius: 50%;
+  background: white; transition: transform .2s;
+}
+.toggle-switch.on .toggle-knob { transform: translateX(20px); }

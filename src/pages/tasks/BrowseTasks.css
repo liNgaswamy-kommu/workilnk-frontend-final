@@ -1,0 +1,42 @@
+.filters-panel {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--r-lg); padding: 20px 24px; margin-bottom: 24px;
+}
+.filters-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+.filter-col { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 140px; }
+.filter-col label { font-size: 12px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: .05em; }
+.filter-col-nearby { display: flex; flex-direction: column; gap: 6px; flex: 2; min-width: 280px; }
+.btn-clear-filters {
+  background: none; border: 1px solid rgba(230,50,50,.4); color: var(--red);
+  font-size: 13px; font-weight: 600; cursor: pointer; font-family: var(--font-body);
+  padding: 0 12px; height: 40px; border-radius: 8px; transition: opacity .2s;
+}
+.btn-clear-filters:hover { opacity: 0.7; }
+.filter-active { border-color: var(--red) !important; color: var(--red) !important; }
+
+/* ── Instant Task badge ── */
+.instant-badge {
+  display: inline-flex; align-items: center;
+  padding: 2px 8px; border-radius: 20px;
+  font-size: 11px; font-weight: 700;
+  background: rgba(245,158,11,.2); color: #fbbf24;
+  border: 1px solid rgba(245,158,11,.3);
+}
+
+/* ── Days badge ── */
+.days-badge {
+  display: inline-flex; align-items: center;
+  font-size: 11px; color: var(--text-muted);
+}
+
+/* ── Instant info box in modal ── */
+.instant-info-box {
+  background: rgba(245,158,11,.1); border: 1px solid rgba(245,158,11,.25);
+  border-radius: 10px; padding: 10px 14px; font-size: 13px;
+  color: #fbbf24; margin: 8px 0; line-height: 1.5;
+}

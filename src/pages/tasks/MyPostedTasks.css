@@ -1,0 +1,16 @@
+/* MyPostedTasks - uses global styles, minimal overrides needed */
+
+/* ── Instant Task badge ── */
+.instant-badge {
+  display: inline-flex; align-items: center;
+  padding: 2px 8px; border-radius: 20px;
+  font-size: 11px; font-weight: 700;
+  background: rgba(245,158,11,.2); color: #fbbf24;
+  border: 1px solid rgba(245,158,11,.3);
+}
+
+/* ── Days badge ── */
+.days-badge {
+  display: inline-flex; align-items: center;
+  font-size: 11px; color: var(--text-muted);
+}
